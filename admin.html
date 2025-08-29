@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Registered Users</title>
+</head>
+<body style="font-family:Arial; text-align:center;">
+  <h2>Registered Users</h2>
+  <ul id="userList"></ul>
+
+  <script>
+    let users = JSON.parse(localStorage.getItem("users")) || [];
+    let list = document.getElementById("userList");
+
+    users.forEach(u => {
+      let li = document.createElement("li");
+      li.textContent = `Username: ${u.username}, Password: ${u.password}`;
+      list.appendChild(li);
+    });
+  </script>
+</body>
+</html>

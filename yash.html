@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saveetha University - Course Scheduler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Saveetha University - Course Scheduler</h1>
+
+    <!-- Register Form -->
+    <div id="registerPage">
+      <h2>Register</h2>
+      <input type="text" id="regUsername" placeholder="Username">
+      <input type="password" id="regPassword" placeholder="Password">
+      <button onclick="register()">Register</button>
+      <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+
+    <!-- Login Form -->
+    <div id="loginPage" style="display:none;">
+      <h2>Login</h2>
+      <input type="text" id="loginUsername" placeholder="Username">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p>Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" style="display:none;">
+      <h2>Welcome, <span id="currentUser"></span></h2>
+      <h3>Available Courses</h3>
+      <ul id="courseList"></ul>
+
+      <h3>Timetable</h3>
+      <table border="1">
+        <tr><th>Course</th><th>Day</th><th>Time</th></tr>
+        <tr><td>Data Structures</td><td>Mon</td><td>10:00 - 11:00</td></tr>
+        <tr><td>Algorithms</td><td>Tue</td><td>11:00 - 12:00</td></tr>
+        <tr><td>Operating Systems</td><td>Wed</td><td>1:00 - 2:00</td></tr>
+        <tr><td>Database Systems</td><td>Thu</td><td>2:00 - 3:00</td></tr>
+        <tr><td>Computer Networks</td><td>Fri</td><td>10:00 - 11:00</td></tr>
+        <tr><td>Machine Learning</td><td>Sat</td><td>11:00 - 12:00</td></tr>
+      </table>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

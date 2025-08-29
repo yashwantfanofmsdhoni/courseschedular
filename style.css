@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: url('https://www.saveetha.ac.in/images/slider1.jpg') no-repeat center center/cover;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.6);
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 80%;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  background: #00c853;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #009624;
+}
+
+a {
+  color: #80d8ff;
+  cursor: pointer;
+}
